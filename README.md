@@ -1,2 +1,21 @@
-# Image-Gallery-with-Filter
-A responsive Image Gallery with category filter functionality using HTML, CSS, and JavaScript. Users can easily browse and filter images with a clean and modern interface.
+# Advanced Student Registration Form
+
+This project is built using HTML, CSS, and JavaScript with LocalStorage.
+
+## Features
+
+• Add Student  
+• View Student  
+• Edit Student  
+• Delete Student  
+• Data saved in LocalStorage  
+
+## Technologies
+
+HTML  
+CSS  
+JavaScript  
+
+## Author
+
+Chandu Lal
